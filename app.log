@@ -1,0 +1,27 @@
+2025-12-17 15:16:37,138 - __main__ - INFO - 开始从Google News抓取新闻，关键词: Trump China，限制: 10
+2025-12-17 15:16:40,454 - __main__ - INFO - 开始从Google News抓取新闻，关键词: Trump China，限制: 10
+2025-12-17 15:16:42,597 - __main__ - ERROR - 获取真实新闻失败: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
+2025-12-17 15:16:45,454 - __main__ - ERROR - 获取真实新闻失败: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
+2025-12-17 15:16:45,676 - __main__ - INFO - 开始保存数据到CSV文件: trump_china_sentiment_data.csv
+2025-12-17 15:16:45,735 - __main__ - INFO - 合并现有数据，去重后共有 8 条记录
+2025-12-17 15:16:45,751 - __main__ - INFO - 数据保存成功，共 8 条记录
+2025-12-17 15:17:11,365 - __main__ - INFO - 开始从Google News抓取新闻，关键词: Trump China，限制: 10
+2025-12-17 15:17:17,172 - __main__ - ERROR - 获取真实新闻失败: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
+2025-12-17 15:17:17,180 - __main__ - INFO - 开始保存数据到CSV文件: trump_china_sentiment_data.csv
+2025-12-17 15:17:17,187 - __main__ - INFO - 合并现有数据，去重后共有 8 条记录
+2025-12-17 15:17:17,197 - __main__ - INFO - 数据保存成功，共 8 条记录
+2025-12-17 15:17:43,923 - __main__ - INFO - 开始加载Hugging Face模型...
+2025-12-17 15:17:50,090 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-17 15:21:23,356 - __main__ - INFO - 开始从Google News抓取新闻，关键词: Trump China，限制: 10
+2025-12-17 15:21:29,659 - __main__ - INFO - 成功抓取10条新闻
+2025-12-17 15:21:29,723 - __main__ - INFO - 开始保存数据到CSV文件: trump_china_sentiment_data.csv
+2025-12-17 15:21:29,740 - __main__ - INFO - 合并现有数据，去重后共有 8 条记录
+2025-12-17 15:21:29,757 - __main__ - INFO - 数据保存成功，共 8 条记录
+2025-12-17 15:23:23,197 - __main__ - INFO - 开始保存数据到CSV文件: trump_china_sentiment_data.csv
+2025-12-17 15:23:23,206 - __main__ - INFO - 合并现有数据，去重后共有 8 条记录
+2025-12-17 15:23:23,217 - __main__ - INFO - 数据保存成功，共 8 条记录
+2025-12-17 15:23:24,324 - __main__ - INFO - 开始从Google News抓取新闻，关键词: Trump China，限制: 20
+2025-12-17 15:23:29,168 - __main__ - INFO - 成功抓取20条新闻
+2025-12-17 15:23:29,196 - __main__ - INFO - 开始保存数据到CSV文件: trump_china_sentiment_data.csv
+2025-12-17 15:23:29,210 - __main__ - INFO - 合并现有数据，去重后共有 15 条记录
+2025-12-17 15:23:29,218 - __main__ - INFO - 数据保存成功，共 15 条记录
