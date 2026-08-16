@@ -231,3 +231,7 @@ trump_china_dashboard/
 ---
 
 **特朗普中国言论监测仪表盘** - 实时洞察，智能分析，助力投资决策！ 🚀
+
+## 作者
+
+stormchaser
